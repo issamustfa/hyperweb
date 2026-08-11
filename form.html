@@ -1,0 +1,2590 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="HyperWeb - استمارة طلب إنشاء موقع إلكتروني."
+    >
+
+    <meta
+        name="author"
+        content="HyperWeb"
+    >
+
+    <title>
+        HyperWeb | طلب إنشاء موقع إلكتروني
+    </title>
+
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- Form Stylesheet -->
+    <link
+        rel="stylesheet"
+        href="css/form.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- ==================== Form Header ==================== -->
+
+    <header class="form-header">
+
+        <div class="container form-header-content">
+
+
+            <a
+                href="index.html"
+                class="form-logo"
+                aria-label="HyperWeb - الصفحة الرئيسية"
+            >
+
+                <span class="form-logo-mark">
+                    H
+                </span>
+
+                <span class="form-logo-text">
+                    HyperWeb
+                </span>
+
+            </a>
+
+
+            <a
+                href="index.html"
+                class="back-home-button"
+            >
+                العودة للرئيسية
+            </a>
+
+
+        </div>
+
+    </header>
+
+
+    <main class="form-page">
+
+        <!-- ==================== Form Introduction ==================== -->
+
+        <section class="form-intro">
+
+            <div class="container">
+
+                <div class="form-intro-content">
+
+                    <span class="form-intro-label">
+                        HyperWeb
+                    </span>
+
+                    <h1>
+                        طلب إنشاء موقع إلكتروني
+                    </h1>
+
+                    <p>
+                        مرحبًا بك! 👋
+                        <br>
+                        يرجى تعبئة البيانات التالية بأكبر قدر ممكن من الدقة،
+                        حتى نتمكن من فهم احتياجاتك وتنفيذ الموقع بالشكل المناسب.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== Main Form ==================== -->
+
+        <section class="form-section">
+
+            <div class="container">
+
+                <form
+                    id="websiteRequestForm"
+                    class="website-request-form"
+                    novalidate
+                    
+                >                    <!-- ==================== Section 1 ==================== -->
+
+                    <fieldset class="form-group">
+
+                        <legend>
+                            <span class="section-number">1</span>
+                            البيانات الشخصية
+                        </legend>
+
+
+                        <div class="fields-grid">
+
+
+                            <!-- Full Name -->
+                            <div class="form-field">
+
+                                <label for="fullName">
+                                    الاسم الكامل
+                                    <span class="required">*</span>
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="fullName"
+                                    name="fullName"
+                                    placeholder="اكتب اسمك الكامل"
+                                    autocomplete="name"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- Phone / WhatsApp -->
+                            <div class="form-field">
+
+                                <label for="phone">
+                                    رقم الهاتف / واتساب
+                                    <span class="required">*</span>
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    placeholder="مثال: 01000000000"
+                                    autocomplete="tel"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- Email -->
+                            <div class="form-field">
+
+                                <label for="email">
+                                    البريد الإلكتروني
+                                    <span class="required">*</span>
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="example@email.com"
+                                    autocomplete="email"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- Company / Project Name -->
+                            <div class="form-field">
+
+                                <label for="companyName">
+                                    اسم الشركة أو المشروع (إن وجد)
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="companyName"
+                                    name="companyName"
+                                    placeholder="اكتب اسم الشركة أو المشروع"
+                                    autocomplete="organization"
+                                >
+
+                            </div>
+
+
+                            <!-- City / Country -->
+                            <div class="form-field">
+
+                                <label for="location">
+                                    المدينة / الدولة
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="location"
+                                    name="location"
+                                    placeholder="مثال: الإسكندرية / مصر"
+                                    autocomplete="address-level2"
+                                >
+
+                            </div>
+
+
+                        </div>
+
+                    </fieldset>
+                                        <!-- ==================== Section 2 ==================== -->
+
+                    <fieldset class="form-group">
+
+                        <legend>
+                            <span class="section-number">2</span>
+                            معلومات المشروع
+                        </legend>
+
+
+                        <!-- Website / Project Name -->
+                        <div class="form-field full-width">
+
+                            <label for="projectName">
+                                ما اسم الموقع أو المشروع؟
+                                <span class="required">*</span>
+                            </label>
+
+                            <input
+                                type="text"
+                                id="projectName"
+                                name="projectName"
+                                placeholder="اكتب اسم الموقع أو المشروع"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- Website Type -->
+                        <div class="form-field full-width">
+
+                            <label>
+                                ما نوع الموقع المطلوب؟
+                                <span class="required">*</span>
+                            </label>
+
+
+                            <div class="options-grid">
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="websiteType"
+                                        value="موقع شخصي"
+                                        required
+                                    >
+
+                                    <span>
+                                        موقع شخصي
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="websiteType"
+                                        value="موقع شركة"
+                                    >
+
+                                    <span>
+                                        موقع شركة
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="websiteType"
+                                        value="متجر إلكتروني"
+                                    >
+
+                                    <span>
+                                        متجر إلكتروني
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="websiteType"
+                                        value="مدونة / أخبار"
+                                    >
+
+                                    <span>
+                                        مدونة / أخبار
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="websiteType"
+                                        value="موقع خدمات"
+                                    >
+
+                                    <span>
+                                        موقع خدمات
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="websiteType"
+                                        value="موقع تعريفي"
+                                    >
+
+                                    <span>
+                                        موقع تعريفي
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="websiteType"
+                                        value="منصة تعليمية"
+                                    >
+
+                                    <span>
+                                        منصة تعليمية
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="websiteType"
+                                        value="موقع حجز ومواعيد"
+                                    >
+
+                                    <span>
+                                        موقع حجز ومواعيد
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="websiteType"
+                                        value="منتدى / مجتمع"
+                                    >
+
+                                    <span>
+                                        منتدى / مجتمع
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item option-item-other">
+
+                                    <input
+                                        type="radio"
+                                        name="websiteType"
+                                        value="موقع آخر"
+                                    >
+
+                                    <span>
+                                        موقع آخر
+                                    </span>
+
+                                </label>
+
+
+                            </div>
+
+
+                            <div class="form-field option-other-field">
+
+                                <label for="otherWebsiteType">
+                                    اذكر نوع الموقع
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="otherWebsiteType"
+                                    name="otherWebsiteType"
+                                    placeholder="اكتب نوع الموقع المطلوب"
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Domain Question -->
+                        <div class="form-field full-width">
+
+                            <label>
+                                هل لديك اسم نطاق (Domain)؟
+                            </label>
+
+
+                            <div class="options-grid options-grid-small">
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="hasDomain"
+                                        value="نعم"
+                                    >
+
+                                    <span>
+                                        نعم
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="hasDomain"
+                                        value="لا"
+                                    >
+
+                                    <span>
+                                        لا
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="hasDomain"
+                                        value="لا أعرف وأحتاج للمساعدة"
+                                    >
+
+                                    <span>
+                                        لا أعرف وأحتاج للمساعدة
+                                    </span>
+
+                                </label>
+
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Domain Name -->
+                        <div class="form-field full-width">
+
+                            <label for="domainName">
+                                إذا كان لديك نطاق، اكتب اسم النطاق
+                            </label>
+
+                            <input
+                                type="text"
+                                id="domainName"
+                                name="domainName"
+                                placeholder="example.com"
+                            >
+
+                        </div>
+
+
+                    </fieldset>
+                                        <!-- ==================== Section 3 ==================== -->
+
+                    <fieldset class="form-group">
+
+                        <legend>
+                            <span class="section-number">3</span>
+                            الهدف من الموقع
+                        </legend>
+
+
+                        <!-- Main Goal -->
+                        <div class="form-field full-width">
+
+                            <label for="websiteGoal">
+                                ما الهدف الأساسي من إنشاء الموقع؟
+                                <span class="required">*</span>
+                            </label>
+
+                            <textarea
+                                id="websiteGoal"
+                                name="websiteGoal"
+                                rows="5"
+                                placeholder="اشرح الهدف الأساسي من إنشاء الموقع..."
+                                required
+                            ></textarea>
+
+                        </div>
+
+
+                        <!-- Target Audience -->
+                        <div class="form-field full-width">
+
+                            <label for="targetAudience">
+                                من هم الأشخاص المستهدفون بالموقع؟
+                            </label>
+
+                            <textarea
+                                id="targetAudience"
+                                name="targetAudience"
+                                rows="4"
+                                placeholder="اذكر الفئة أو الأشخاص الذين تستهدفهم..."
+                            ></textarea>
+
+                        </div>
+
+
+                        <!-- Similar Website -->
+                        <div class="form-field full-width">
+
+                            <label>
+                                هل يوجد موقع مشابه تريد أن يكون موقعك قريبًا منه؟
+                            </label>
+
+
+                            <div class="options-grid options-grid-small">
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="hasSimilarWebsite"
+                                        value="نعم"
+                                    >
+
+                                    <span>
+                                        نعم
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="hasSimilarWebsite"
+                                        value="لا"
+                                    >
+
+                                    <span>
+                                        لا
+                                    </span>
+
+                                </label>
+
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Similar Website Details -->
+                        <div class="form-field full-width">
+
+                            <label for="similarWebsite">
+                                إذا نعم، اذكر الرابط أو اسم الموقع
+                            </label>
+
+                            <input
+                                type="text"
+                                id="similarWebsite"
+                                name="similarWebsite"
+                                placeholder="أدخل رابط الموقع أو اسمه"
+                            >
+
+                        </div>
+
+
+                    </fieldset>
+                                        <!-- ==================== Section 4 ==================== -->
+
+                    <fieldset class="form-group">
+
+                        <legend>
+                            <span class="section-number">4</span>
+                            صفحات الموقع المطلوبة
+                        </legend>
+
+
+                        <div class="form-field full-width">
+
+                            <label>
+                                حدد الصفحات التي تريدها:
+                            </label>
+
+
+                            <div class="options-grid">
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="pages[]"
+                                        value="الرئيسية"
+                                    >
+
+                                    <span>
+                                        الرئيسية
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="pages[]"
+                                        value="من نحن"
+                                    >
+
+                                    <span>
+                                        من نحن
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="pages[]"
+                                        value="خدماتنا"
+                                    >
+
+                                    <span>
+                                        خدماتنا
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="pages[]"
+                                        value="منتجاتنا"
+                                    >
+
+                                    <span>
+                                        منتجاتنا
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="pages[]"
+                                        value="معرض الصور"
+                                    >
+
+                                    <span>
+                                        معرض الصور
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="pages[]"
+                                        value="معرض الفيديوهات"
+                                    >
+
+                                    <span>
+                                        معرض الفيديوهات
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="pages[]"
+                                        value="المدونة / المقالات"
+                                    >
+
+                                    <span>
+                                        المدونة / المقالات
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="pages[]"
+                                        value="الأسئلة الشائعة"
+                                    >
+
+                                    <span>
+                                        الأسئلة الشائعة
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="pages[]"
+                                        value="تواصل معنا"
+                                    >
+
+                                    <span>
+                                        تواصل معنا
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="pages[]"
+                                        value="سياسة الخصوصية"
+                                    >
+
+                                    <span>
+                                        سياسة الخصوصية
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="pages[]"
+                                        value="الشروط والأحكام"
+                                    >
+
+                                    <span>
+                                        الشروط والأحكام
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="pages[]"
+                                        value="تسجيل الدخول"
+                                    >
+
+                                    <span>
+                                        تسجيل الدخول
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="pages[]"
+                                        value="إنشاء حساب"
+                                    >
+
+                                    <span>
+                                        إنشاء حساب
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="pages[]"
+                                        value="لوحة تحكم"
+                                    >
+
+                                    <span>
+                                        لوحة تحكم
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item option-item-other">
+
+                                    <input
+                                        type="checkbox"
+                                        name="pages[]"
+                                        value="صفحة أخرى"
+                                    >
+
+                                    <span>
+                                        صفحة أخرى
+                                    </span>
+
+                                </label>
+
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Additional Pages -->
+                        <div class="form-field full-width">
+
+                            <label for="additionalPages">
+                                هل تريد صفحات إضافية؟
+                            </label>
+
+                            <textarea
+                                id="additionalPages"
+                                name="additionalPages"
+                                rows="4"
+                                placeholder="اذكر أي صفحات إضافية تريدها..."
+                            ></textarea>
+
+                        </div>
+
+
+                    </fieldset>
+                                        <!-- ==================== Section 5 ==================== -->
+
+                    <fieldset class="form-group">
+
+                        <legend>
+                            <span class="section-number">5</span>
+                            الوظائف والمميزات
+                        </legend>
+
+
+                        <div class="form-field full-width">
+
+                            <label>
+                                ما المميزات التي تريدها في الموقع؟
+                            </label>
+
+
+                            <div class="options-grid">
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="نموذج تواصل"
+                                    >
+
+                                    <span>
+                                        نموذج تواصل
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="واتساب"
+                                    >
+
+                                    <span>
+                                        واتساب
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="بحث داخل الموقع"
+                                    >
+
+                                    <span>
+                                        بحث داخل الموقع
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="تسجيل المستخدمين"
+                                    >
+
+                                    <span>
+                                        تسجيل المستخدمين
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="تسجيل الدخول"
+                                    >
+
+                                    <span>
+                                        تسجيل الدخول
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="نظام تعليقات"
+                                    >
+
+                                    <span>
+                                        نظام تعليقات
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="نظام تقييم"
+                                    >
+
+                                    <span>
+                                        نظام تقييم
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="نظام تصويت واستطلاعات"
+                                    >
+
+                                    <span>
+                                        نظام تصويت واستطلاعات
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="إشعارات"
+                                    >
+
+                                    <span>
+                                        إشعارات
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="رفع صور وملفات"
+                                    >
+
+                                    <span>
+                                        رفع صور وملفات
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="حجز مواعيد"
+                                    >
+
+                                    <span>
+                                        حجز مواعيد
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="الدفع الإلكتروني"
+                                    >
+
+                                    <span>
+                                        الدفع الإلكتروني
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="سلة مشتريات"
+                                    >
+
+                                    <span>
+                                        سلة مشتريات
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="إدارة المنتجات"
+                                    >
+
+                                    <span>
+                                        إدارة المنتجات
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="إدارة الطلبات"
+                                    >
+
+                                    <span>
+                                        إدارة الطلبات
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="لوحة تحكم للإدارة"
+                                    >
+
+                                    <span>
+                                        لوحة تحكم للإدارة
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="إحصائيات وزيارات"
+                                    >
+
+                                    <span>
+                                        إحصائيات وزيارات
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="ربط Google Maps"
+                                    >
+
+                                    <span>
+                                        ربط Google Maps
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="ربط وسائل التواصل الاجتماعي"
+                                    >
+
+                                    <span>
+                                        ربط وسائل التواصل الاجتماعي
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item option-item-other">
+
+                                    <input
+                                        type="checkbox"
+                                        name="features[]"
+                                        value="ميزة أخرى"
+                                    >
+
+                                    <span>
+                                        ميزة أخرى
+                                    </span>
+
+                                </label>
+
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Custom Feature -->
+                        <div class="form-field full-width">
+
+                            <label for="customFeature">
+                                اشرح أي وظيفة خاصة تريدها
+                            </label>
+
+                            <textarea
+                                id="customFeature"
+                                name="customFeature"
+                                rows="5"
+                                placeholder="اشرح الوظيفة أو الميزة الخاصة التي تريد تنفيذها..."
+                            ></textarea>
+
+                        </div>
+
+
+                    </fieldset>
+                                      <!-- ==================== Section 6 ==================== -->
+
+                    <fieldset class="form-group">
+
+                        <legend>
+                            <span class="section-number">6</span>
+                            التصميم
+                        </legend>
+
+
+                        <!-- Design Style -->
+                        <div class="form-field full-width">
+
+                            <label>
+                                ما الشكل الذي تفضله؟
+                            </label>
+
+
+                            <div class="options-grid">
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="designStyle"
+                                        value="بسيط"
+                                    >
+
+                                    <span>
+                                        بسيط
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="designStyle"
+                                        value="احترافي"
+                                    >
+
+                                    <span>
+                                        احترافي
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="designStyle"
+                                        value="عصري"
+                                    >
+
+                                    <span>
+                                        عصري
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="designStyle"
+                                        value="فخم"
+                                    >
+
+                                    <span>
+                                        فخم
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="designStyle"
+                                        value="تقني"
+                                    >
+
+                                    <span>
+                                        تقني
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="designStyle"
+                                        value="رسمي"
+                                    >
+
+                                    <span>
+                                        رسمي
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="designStyle"
+                                        value="شبابي"
+                                    >
+
+                                    <span>
+                                        شبابي
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="designStyle"
+                                        value="لا أعرف وأريد اقتراحًا مناسبًا"
+                                    >
+
+                                    <span>
+                                        لا أعرف وأريد اقتراحًا مناسبًا
+                                    </span>
+
+                                </label>
+
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Preferred Colors -->
+                        <div class="form-field full-width">
+
+                            <label for="preferredColors">
+                                الألوان المفضلة
+                            </label>
+
+                            <input
+                                type="text"
+                                id="preferredColors"
+                                name="preferredColors"
+                                placeholder="اكتب الألوان التي تفضلها"
+                            >
+
+                        </div>
+
+
+                        <!-- Logo -->
+                        <div class="form-field full-width">
+
+                            <label>
+                                هل لديك شعار (Logo)؟
+                            </label>
+
+
+                            <div class="options-grid options-grid-small">
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="hasLogo"
+                                        value="نعم"
+                                    >
+
+                                    <span>
+                                        نعم
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="hasLogo"
+                                        value="لا"
+                                    >
+
+                                    <span>
+                                        لا
+                                    </span>
+
+                                </label>
+
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Visual Identity -->
+                        <div class="form-field full-width">
+
+                            <label>
+                                هل لديك صور أو هوية بصرية للمشروع؟
+                            </label>
+
+
+                            <div class="options-grid options-grid-small">
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="hasVisualIdentity"
+                                        value="نعم"
+                                    >
+
+                                    <span>
+                                        نعم
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="hasVisualIdentity"
+                                        value="لا"
+                                    >
+
+                                    <span>
+                                        لا
+                                    </span>
+
+                                </label>
+
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Design Inspiration -->
+                        <div class="form-field full-width">
+
+                            <label for="designInspiration">
+                                هل يوجد تصميم أو موقع تريد الاستلهام منه؟
+                            </label>
+
+                            <textarea
+                                id="designInspiration"
+                                name="designInspiration"
+                                rows="4"
+                                placeholder="اذكر الرابط أو صف التصميم الذي تريده..."
+                            ></textarea>
+
+                        </div>
+
+
+                    </fieldset>
+                                        <!-- ==================== Section 7 ==================== -->
+
+                    <fieldset class="form-group">
+
+                        <legend>
+                            <span class="section-number">7</span>
+                            اللغات
+                        </legend>
+
+
+                        <!-- Website Languages -->
+                        <div class="form-field full-width">
+
+                            <label>
+                                ما اللغات المطلوبة؟
+                            </label>
+
+
+                            <div class="options-grid">
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="languages[]"
+                                        value="العربية"
+                                    >
+
+                                    <span>
+                                        العربية
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="languages[]"
+                                        value="الإنجليزية"
+                                    >
+
+                                    <span>
+                                        الإنجليزية
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item option-item-other">
+
+                                    <input
+                                        type="checkbox"
+                                        name="languages[]"
+                                        value="لغة أخرى"
+                                    >
+
+                                    <span>
+                                        لغة أخرى
+                                    </span>
+
+                                </label>
+
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Other Language -->
+                        <div class="form-field full-width">
+
+                            <label for="otherLanguage">
+                                اذكر اللغة الأخرى
+                            </label>
+
+                            <input
+                                type="text"
+                                id="otherLanguage"
+                                name="otherLanguage"
+                                placeholder="اكتب اللغة المطلوبة"
+                            >
+
+                        </div>
+
+
+                        <!-- Responsive -->
+                        <div class="form-field full-width">
+
+                            <label>
+                                هل تريد الموقع يدعم الهاتف والكمبيوتر والتابلت؟
+                            </label>
+
+
+                            <div class="options-grid options-grid-small">
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="responsive"
+                                        value="نعم"
+                                    >
+
+                                    <span>
+                                        نعم
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="responsive"
+                                        value="لا"
+                                    >
+
+                                    <span>
+                                        لا
+                                    </span>
+
+                                </label>
+
+
+                            </div>
+
+                        </div>
+
+
+                    </fieldset>
+
+                    <fieldset class="form-group">
+
+                        <legend>
+                            <span class="section-number">8</span>
+                            المحتوى
+                        </legend>
+
+
+                        <!-- Content Status -->
+                        <div class="form-field full-width">
+
+                            <label>
+                                هل المحتوى جاهز؟
+                            </label>
+
+
+                            <div class="options-grid">
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="contentStatus"
+                                        value="نعم، كل المحتوى جاهز"
+                                    >
+
+                                    <span>
+                                        نعم، كل المحتوى جاهز
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="contentStatus"
+                                        value="جزء من المحتوى جاهز"
+                                    >
+
+                                    <span>
+                                        جزء من المحتوى جاهز
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="contentStatus"
+                                        value="لا، أحتاج للمساعدة في كتابته"
+                                    >
+
+                                    <span>
+                                        لا، أحتاج للمساعدة في كتابته
+                                    </span>
+
+                                </label>
+
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Available Content -->
+                        <div class="form-field full-width">
+
+                            <label>
+                                ما الذي ستوفره؟
+                            </label>
+
+
+                            <div class="options-grid">
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="providedContent[]"
+                                        value="النصوص"
+                                    >
+
+                                    <span>
+                                        النصوص
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="providedContent[]"
+                                        value="الصور"
+                                    >
+
+                                    <span>
+                                        الصور
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="providedContent[]"
+                                        value="الفيديوهات"
+                                    >
+
+                                    <span>
+                                        الفيديوهات
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="providedContent[]"
+                                        value="الشعار"
+                                    >
+
+                                    <span>
+                                        الشعار
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="providedContent[]"
+                                        value="معلومات التواصل"
+                                    >
+
+                                    <span>
+                                        معلومات التواصل
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="providedContent[]"
+                                        value="المنتجات والأسعار"
+                                    >
+
+                                    <span>
+                                        المنتجات والأسعار
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="providedContent[]"
+                                        value="لا يوجد حاليًا"
+                                    >
+
+                                    <span>
+                                        لا يوجد حاليًا
+                                    </span>
+
+                                </label>
+
+
+                            </div>
+
+                        </div>
+
+
+                    </fieldset>
+                                        <!-- ==================== Section 9 ==================== -->
+
+                    <fieldset class="form-group">
+
+                        <legend>
+                            <span class="section-number">9</span>
+                            الاستضافة والنطاق
+                        </legend>
+
+
+                        <!-- Hosting -->
+                        <div class="form-field full-width">
+
+                            <label>
+                                هل لديك استضافة؟
+                            </label>
+
+
+                            <div class="options-grid options-grid-small">
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="hasHosting"
+                                        value="نعم"
+                                    >
+
+                                    <span>
+                                        نعم
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="hasHosting"
+                                        value="لا"
+                                    >
+
+                                    <span>
+                                        لا
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="hasHosting"
+                                        value="أحتاج إلى المساعدة"
+                                    >
+
+                                    <span>
+                                        أحتاج إلى المساعدة
+                                    </span>
+
+                                </label>
+
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Domain -->
+                        <div class="form-field full-width">
+
+                            <label>
+                                هل لديك نطاق؟
+                            </label>
+
+
+                            <div class="options-grid options-grid-small">
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="hasDomainHosting"
+                                        value="نعم"
+                                    >
+
+                                    <span>
+                                        نعم
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="hasDomainHosting"
+                                        value="لا"
+                                    >
+
+                                    <span>
+                                        لا
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="hasDomainHosting"
+                                        value="أحتاج إلى المساعدة"
+                                    >
+
+                                    <span>
+                                        أحتاج إلى المساعدة
+                                    </span>
+
+                                </label>
+
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Launch -->
+                        <div class="form-field full-width">
+
+                            <label>
+                                هل تريد رفع الموقع وتشغيله بعد الانتهاء؟
+                            </label>
+
+
+                            <div class="options-grid options-grid-small">
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="launchWebsite"
+                                        value="نعم"
+                                    >
+
+                                    <span>
+                                        نعم
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="launchWebsite"
+                                        value="لا"
+                                    >
+
+                                    <span>
+                                        لا
+                                    </span>
+
+                                </label>
+
+
+                            </div>
+
+                        </div>
+
+
+                    </fieldset>
+                                        <!-- ==================== Section 11 ==================== -->
+
+                    <fieldset class="form-group">
+
+                        <legend>
+                            <span class="section-number">11</span>
+                            موعد التسليم
+                        </legend>
+
+
+                        <!-- Delivery Time -->
+                        <div class="form-field full-width">
+
+                            <label>
+                                متى تحتاج الموقع؟
+                            </label>
+
+
+                            <div class="options-grid">
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="deliveryTime"
+                                        value="خلال أسبوع"
+                                    >
+
+                                    <span>
+                                        خلال أسبوع
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="deliveryTime"
+                                        value="خلال أسبوعين"
+                                    >
+
+                                    <span>
+                                        خلال أسبوعين
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="deliveryTime"
+                                        value="خلال شهر"
+                                    >
+
+                                    <span>
+                                        خلال شهر
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="radio"
+                                        name="deliveryTime"
+                                        value="لا يوجد موعد محدد"
+                                    >
+
+                                    <span>
+                                        لا يوجد موعد محدد
+                                    </span>
+
+                                </label>
+
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Deadline -->
+                        <div class="form-field full-width">
+
+                            <label for="deadline">
+                                هل يوجد موعد نهائي محدد؟
+                            </label>
+
+                            <input
+                                type="text"
+                                id="deadline"
+                                name="deadline"
+                                placeholder="اذكر الموعد النهائي إن وجد"
+                            >
+
+                        </div>
+
+
+                    </fieldset>
+                                        <!-- ==================== Section 12 ==================== -->
+
+                    <fieldset class="form-group">
+
+                        <legend>
+                            <span class="section-number">12</span>
+                            الصيانة والتحديثات
+                        </legend>
+
+
+                        <div class="form-field full-width">
+
+                            <label>
+                                بعد إطلاق الموقع، هل تحتاج إلى:
+                            </label>
+
+
+                            <div class="options-grid">
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="maintenance[]"
+                                        value="صيانة دورية"
+                                    >
+
+                                    <span>
+                                        صيانة دورية
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="maintenance[]"
+                                        value="إضافة محتوى"
+                                    >
+
+                                    <span>
+                                        إضافة محتوى
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="maintenance[]"
+                                        value="تحديث المنتجات"
+                                    >
+
+                                    <span>
+                                        تحديث المنتجات
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="maintenance[]"
+                                        value="تحديثات أمنية"
+                                    >
+
+                                    <span>
+                                        تحديثات أمنية
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="maintenance[]"
+                                        value="نسخ احتياطية"
+                                    >
+
+                                    <span>
+                                        نسخ احتياطية
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="maintenance[]"
+                                        value="تطوير مستقبلي"
+                                    >
+
+                                    <span>
+                                        تطوير مستقبلي
+                                    </span>
+
+                                </label>
+
+
+                                <label class="option-item">
+
+                                    <input
+                                        type="checkbox"
+                                        name="maintenance[]"
+                                        value="لا أحتاج حاليًا"
+                                    >
+
+                                    <span>
+                                        لا أحتاج حاليًا
+                                    </span>
+
+                                </label>
+
+
+                            </div>
+
+                        </div>
+
+
+                    </fieldset>
+                                        <!-- ==================== Section 13 ==================== -->
+
+                    <fieldset class="form-group">
+
+                        <legend>
+                            <span class="section-number">13</span>
+                            معلومات إضافية
+                        </legend>
+
+
+                        <div class="form-field full-width">
+
+                            <label for="additionalInformation">
+                                هل لديك أي ملاحظات أو أفكار تريد تنفيذها؟
+                            </label>
+
+                            <textarea
+                                id="additionalInformation"
+                                name="additionalInformation"
+                                rows="7"
+                                placeholder="اكتب أي ملاحظات أو أفكار أو تفاصيل إضافية تريد إخبارنا بها..."
+                            ></textarea>
+
+                        </div>
+
+
+                    </fieldset>
+<!-- ==================== Section 14 ==================== -->
+
+<fieldset class="form-group file-section">
+
+    <legend>
+        <span class="section-number">14</span>
+        رفع الملفات
+    </legend>
+
+
+    <div class="file-upload-info">
+
+        <p>
+            يمكن إرسال ملفات المشروع مثل:
+        </p>
+
+        <ul>
+
+            <li>الشعار</li>
+
+            <li>الصور</li>
+
+            <li>ملفات الهوية البصرية</li>
+
+            <li>التصميمات</li>
+
+            <li>المستندات</li>
+
+            <li>المحتوى</li>
+
+        </ul>
+
+    </div>
+
+
+    <div class="file-upload-notice">
+
+        <div class="file-notice-icon">
+            !
+        </div>
+
+        <div class="file-notice-content">
+
+            <h3>
+                إرسال الملفات غير متاح حاليًا
+            </h3>
+
+            <p>
+                يمكنك إرسال الملفات المطلوبة بعد التواصل معك
+                ومناقشة تفاصيل المشروع.
+            </p>
+
+            <span>
+                سيتم توجيهك لإرسال الملفات عبر واتساب أو فيسبوك
+                عند الاتفاق على تفاصيل المشروع.
+            </span>
+
+        </div>
+
+    </div>
+
+</fieldset>
+                                        <!-- ==================== Confirmation ==================== -->
+
+                    <fieldset class="form-group confirmation-group">
+
+                        <legend>
+                            <span class="confirmation-icon">✓</span>
+                            تأكيد الطلب
+                        </legend>
+
+
+                        <div class="confirmation-text">
+
+                            <p>
+                                أؤكد أن المعلومات التي قدمتها في هذه الاستمارة
+                                صحيحة قدر الإمكان، وأوافق على التواصل معي
+                                لمناقشة تفاصيل المشروع وتحديد التكلفة النهائية
+                                ومدة التنفيذ.
+                            </p>
+
+                        </div>
+
+
+                        <div class="fields-grid">
+
+
+                            <!-- Confirmation Name -->
+                            <div class="form-field">
+
+                                <label for="confirmationName">
+                                    الاسم
+                                    <span class="required">*</span>
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="confirmationName"
+                                    name="confirmationName"
+                                    placeholder="اكتب اسمك"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- Date -->
+                            <div class="form-field">
+
+                                <label for="requestDate">
+                                    التاريخ
+                                    <span class="required">*</span>
+                                </label>
+
+                                <input
+                                    type="date"
+                                    id="requestDate"
+                                    name="requestDate"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- Signature -->
+                            <div class="form-field full-width">
+
+                                <label for="signature">
+                                    التوقيع (اختياري)
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="signature"
+                                    name="signature"
+                                    placeholder="التوقيع"
+                                >
+
+                            </div>
+
+
+                        </div>
+
+                    </fieldset>
+
+
+
+                    <!-- ==================== Submit Area ==================== -->
+
+                    <div class="form-submit-area">
+
+
+                        <button
+                            type="submit"
+                            id="submitRequest"
+                            class="submit-button"
+                        >
+
+                            <span class="submit-button-text">
+                                إرسال الطلب
+                            </span>
+
+                            <span
+                                class="submit-button-loader"
+                                aria-hidden="true"
+                            ></span>
+
+                        </button>
+
+
+                        <p
+                            id="formStatus"
+                            class="form-status"
+                            role="status"
+                            aria-live="polite"
+                        ></p>
+
+                    </div>
+
+
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==================== After Submission Information ==================== -->
+
+        <section class="after-submit-section">
+
+            <div class="container">
+
+                <div class="after-submit-card">
+
+                    <h2>
+                        📩 بعد إرسال الطلب
+                    </h2>
+
+
+                    <p>
+                        سيتم مراجعة البيانات والتواصل معك لمناقشة:
+                    </p>
+
+
+                    <ul>
+
+                        <li>
+                            تفاصيل الموقع
+                        </li>
+
+                        <li>
+                            المميزات المطلوبة
+                        </li>
+
+                        <li>
+                            التصميم
+                        </li>
+
+                        <li>
+                            التكلفة
+                        </li>
+
+                        <li>
+                            مدة التنفيذ
+                        </li>
+
+                        <li>
+                            الاستضافة والنطاق
+                        </li>
+
+                        <li>
+                            خطوات البدء
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- ==================== Footer ==================== -->
+
+    <footer class="site-footer form-footer">
+
+        <div class="container footer-content">
+
+            <a
+                href="index.html"
+                class="footer-logo"
+            >
+                HyperWeb
+            </a>
+
+
+            <p>
+                إنشاء مواقع إلكترونية باحترافية تناسب مشروعك.
+            </p>
+
+
+            <div class="footer-line"></div>
+
+
+            <p class="copyright">
+                © 2026 HyperWeb. جميع الحقوق محفوظة.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- Form JavaScript -->
+    
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="js/form.js"></script>
+
+</body>
+
+</html>
